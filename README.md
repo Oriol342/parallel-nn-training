@@ -162,4 +162,5 @@ Every count matches what we calculated by hand before profiling, including the 1
 
 ## Authors
 
-Miguel Arlindo Correia Salgueiro and Oriol Figueras Ollé.
+- [Miguel Arlindo Correia Salgueiro](https://github.com/miguelcorreiasalgueiro) 
+- [Oriol Figueras Ollé](https://github.com/Oriol342).
